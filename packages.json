@@ -1,5 +1,16 @@
 [
   {
+    "package": "prolfqua",
+    "url": "https://github.com/fgcz/prolfqua",
+    "metadata": {
+      "review": {
+        "id": 833,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/833"
+      }
+    }
+  },
+  {
     "package": "GTFShift",
     "url": "https://github.com/U-Shift/GTFShift",
     "branch": "ropensci-software-review",
