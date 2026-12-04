@@ -1,5 +1,16 @@
 [
   {
+    "package": "dseams",
+    "url": "https://github.com/d-SEAMS/dseams-r",
+    "metadata": {
+      "review": {
+        "id": 834,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/834"
+      }
+    }
+  },
+  {
     "package": "prolfqua",
     "url": "https://github.com/fgcz/prolfqua",
     "metadata": {
