@@ -1,5 +1,16 @@
 [
   {
+    "package": "datasusr",
+    "url": "https://github.com/StrategicProjects/datasusr",
+    "metadata": {
+      "review": {
+        "id": 835,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/835"
+      }
+    }
+  },
+  {
     "package": "dseams",
     "url": "https://github.com/d-SEAMS/dseams-r",
     "metadata": {
