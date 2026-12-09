@@ -1,5 +1,27 @@
 [
   {
+    "package": "cdmetapopR",
+    "url": "https://github.com/ComputationalEcologyLab/cdmetapopR",
+    "metadata": {
+      "review": {
+        "id": 842,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/842"
+      }
+    }
+  },
+  {
+    "package": "tsdrtools",
+    "url": "https://github.com/capro-uio/tsdrtools",
+    "metadata": {
+      "review": {
+        "id": 841,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/841"
+      }
+    }
+  },
+  {
     "package": "datagrade",
     "url": "https://github.com/ohalukdemirhan/datagrade",
     "metadata": {
