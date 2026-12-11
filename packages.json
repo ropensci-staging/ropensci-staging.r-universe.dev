@@ -1,5 +1,16 @@
 [
   {
+    "package": "datasusr",
+    "url": "https://github.com/StrategicProjects/datasusr",
+    "metadata": {
+      "review": {
+        "id": 843,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/843"
+      }
+    }
+  },
+  {
     "package": "cdmetapopR",
     "url": "https://github.com/ComputationalEcologyLab/cdmetapopR",
     "metadata": {
@@ -29,17 +40,6 @@
         "id": 836,
         "organization": "rOpenSci Software Review",
         "url": "https://github.com/ropensci/software-review/issues/836"
-      }
-    }
-  },
-  {
-    "package": "datasusr",
-    "url": "https://github.com/StrategicProjects/datasusr",
-    "metadata": {
-      "review": {
-        "id": 835,
-        "organization": "rOpenSci Software Review",
-        "url": "https://github.com/ropensci/software-review/issues/835"
       }
     }
   },
