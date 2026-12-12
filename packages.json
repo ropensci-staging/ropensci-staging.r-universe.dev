@@ -1,5 +1,16 @@
 [
   {
+    "package": "edaphos",
+    "url": "https://github.com/HugoMachadoRodrigues/edaphos",
+    "metadata": {
+      "review": {
+        "id": 844,
+        "organization": "rOpenSci Software Review",
+        "url": "https://github.com/ropensci/software-review/issues/844"
+      }
+    }
+  },
+  {
     "package": "datasusr",
     "url": "https://github.com/StrategicProjects/datasusr",
     "metadata": {
